@@ -1,4 +1,5 @@
-[deteccao_fraude.ipynb](https://github.com/user-attachments/files/36618229/deteccao_fraude.ipynb)
+[deteccao_fraude.ipynb](https://github.com/user-attachments/files/36619812/deteccao_fraude.ipynb)
+
 # desafio_credit-card-fraud-detection
 desafio dio Detecção de Anomalias em Transações em Python
 
