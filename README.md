@@ -49,26 +49,6 @@ Todos os modelos foram avaliados no mesmo conjunto de teste estratificado (`n=56
 - **Resultados de referência no limiar `0.70`:** `TP=84`, `FP=32`, `FN=14` (recall aproximado de `0.8571` sobre as 98 fraudes), `F1=0.7850` (em comparação a `0.30` com `TP=88`, `FP=103`, `FN=10`, `F1=0.6090`).
 - **Recomendação de evolução:** em produção, complementar o corte de `0.70` com autenticação em duas etapas para transações em faixa intermediária, evitando bloqueios definitivos em clientes legítimos.
 
-## Estrutura do Repositório
-```text
-.
-├── data/
-│   └── creditcard.csv          # Dataset original (não versionar se houver restrição)
-├── notebooks/
-│   └── fraud_detection.ipynb   # EDA, pré-processamento, treino, curvas, limiares e GridSearchCV
-├── models/                     # Artefatos persistidos (opcional, ex.: xgb_baseline.joblib)
-├── requirements.txt
-└── README.md
-```
-
-## Instalação e Execução
-```bash
-python -m venv .venv
-source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-jupyter lab
-```
-> Certifique-se de incluir no `requirements.txt` as dependências utilizadas no notebook (`numpy`, `pandas`, `scikit-learn`, `xgboost`, `matplotlib`, `seaborn`, `joblib`).
 
 ## Limitações e Próximos Passos
 - **Anonimização:** as colunas `V1–V28` são componentes PCA, o que restringe explicações diretas de negócio sem camadas adicionais de monitoramento.
@@ -76,8 +56,7 @@ jupyter lab
 - **Custo financeiro:** a escolha do limiar `0.70` priorizou redução de `FP`, mas ainda não pondera valores monetários específicos de perda por fraude (`FN`) vs. custo de atendimento (`FP`).
 - **Auditoria do pipeline:** revisar a construção do `Pipeline` no `GridSearchCV` para eliminar qualquer risco de *data leakage* e persistir o modelo final (`joblib`).
 
-## Licença
-Defina a licença do código (ex.: MIT) e observe os termos de uso da fonte original do dataset `creditcard.csv`.
+
 
 ## Arquivos do repositório
 - `deteccao_fraude.ipynb` — pipeline completo com saídas e gráficos salvos.
