@@ -1,3 +1,4 @@
+[deteccao_fraude.ipynb](https://github.com/user-attachments/files/36618229/deteccao_fraude.ipynb)
 # desafio_credit-card-fraud-detection
 desafio dio Detecção de Anomalias em Transações em Python
 
@@ -30,4 +31,4 @@ A base tem forte desbalanceamento: a maioria das transações é legítima (`0`)
 - (Liste suas alterações: ex. comparação de reamostragem, grade de limiares ou features extras.)
 
 ## Arquivos do repositório
-- `notebook.ipynb` — pipeline completo com saídas e gráficos salvos.
+- `deteccao_fraude.ipynb` — pipeline completo com saídas e gráficos salvos.
