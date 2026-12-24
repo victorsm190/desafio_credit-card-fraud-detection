@@ -54,7 +54,6 @@ Todos os modelos foram avaliados no mesmo conjunto de teste estratificado (`n=56
 ## Limitações e Próximos Passos
 - **Anonimização:** as colunas `V1–V28` são componentes PCA, o que restringe explicações diretas de negócio sem camadas adicionais de monitoramento.
 - **Validação temporal:** o split estratificado `80/20` não mede *data drift* ou sazonalidade ao longo do tempo.
-- **Custo financeiro:** a escolha do limiar `0.70` priorizou redução de `FP`, mas ainda não pondera valores monetários específicos de perda por fraude (`FN`) vs. custo de atendimento (`FP`).
 - **Auditoria do pipeline:** revisar a construção do `Pipeline` no `GridSearchCV` para eliminar qualquer risco de *data leakage* e persistir o modelo final (`joblib`).
 
 
